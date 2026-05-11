@@ -1,4 +1,5 @@
 import { useState, useRef } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 /* ─── CONSTANTS ─────────────────────────────────────────── */
 const RATINGS = ["Any", "G", "PG", "PG-13", "R", "TV-G", "TV-14", "TV-MA"];
@@ -628,6 +629,7 @@ export default function App() {
         </div>
 
       </div>
+      <Analytics />
     </>
   );
 }
